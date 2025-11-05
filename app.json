@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "ServiceHub Technician",
+    "slug": "servicehub-engineer",
+    "version": "1.0.2",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "extra": {
+      "eas": {
+        "projectId": "b74d0775-6b8f-4d3a-8898-cfbff55c8d04"
+      }
+    },
+    "owner": "servicehub",
+    "android": {
+      "versionCode": 102,
+      "googleServicesFile": "./google-services.json",
+      "sound": "./src/assets/sounds/servicehub_new.mp3"
+    }
+  }
+}

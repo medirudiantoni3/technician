@@ -1,0 +1,53 @@
+{
+  "cli": {
+    "version": ">= 0.35.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "development": {
+      "developmentClient": false,
+      "env": {
+        "EXPO_PUBLIC_BACKEND_API": "https://api-dev.servicehub.id",
+        "EXPO_PUBLIC_ENVIRONMENT": "development",
+        "EXPO_PUBLIC_DEVELOPMENT": "false",
+        "EXPO_PUBLIC_NOTIFICATION_KEY": "lUjM-3LnoLJcB2Tlj70InU01mEs9K-DahCnzVOfn"
+      },
+      "android": {
+        "buildType": "apk",
+        "credentialsSource": "local",
+        "gradleCommand": ":app:assembleRelease"
+      },
+      "node": "22.14.0"
+    },
+    "preview": {
+      "developmentClient": false,
+      "env": {
+        "EXPO_PUBLIC_BACKEND_API": "https://sys.servicehub.id",
+        "EXPO_PUBLIC_ENVIRONMENT": "production",
+        "EXPO_PUBLIC_DEVELOPMENT": "false",
+        "EXPO_PUBLIC_NOTIFICATION_KEY": "lUjM-3LnoLJcB2Tlj70InU01mEs9K-DahCnzVOfn"
+      },
+      "android": {
+        "buildType": "apk",
+        "credentialsSource": "local"
+      },
+      "node": "22.14.0"
+    },
+    "production": {
+      "developmentClient": false,
+      "env": {
+        "EXPO_PUBLIC_BACKEND_API": "https://sys.servicehub.id",
+        "EXPO_PUBLIC_ENVIRONMENT": "production",
+        "EXPO_PUBLIC_DEVELOPMENT": "false",
+        "EXPO_PUBLIC_NOTIFICATION_KEY": "lUjM-3LnoLJcB2Tlj70InU01mEs9K-DahCnzVOfn"
+      },
+      "android": {
+        "credentialsSource": "local"
+      },
+      "node": "22.14.0"
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

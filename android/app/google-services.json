@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "565427335164",
+    "project_id": "service-hub-engineer",
+    "storage_bucket": "service-hub-engineer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565427335164:android:f1286c1d7491b5acd48c79",
+        "android_client_info": {
+          "package_name": "id.servicehub.engineer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRCrdhD9AXDs4EVv1QS7S-VZ3VLMr4p-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
